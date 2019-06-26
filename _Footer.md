@@ -1,3 +1,3 @@
-[< Вернуться на главную страницу](https://github.com/StasF1/turboCharger)
+[< Вернуться на главную страницу turboCharger](https://github.com/StasF1/turboCharger)
 
-[v Скачать последнюю стабильную версию](https://github.com/StasF1/turboCharger/archive/v4.1.zip)
+[v Скачать последнюю стабильную версию v-4.1](https://github.com/StasF1/turboCharger/archive/v4.1.zip)
