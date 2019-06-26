@@ -1,4 +1,4 @@
-[**[<]** Вернуться на главную страницу _Wiki_](https://github.com/StasF1/turboCharger/Wiki)
+[**[<]** Вернуться на главную страницу _Wiki_](https://github.com/StasF1/turboCharger/wiki)
 
 [**[<]** Вернуться на главную страницу _turboCharger_](https://github.com/StasF1/turboCharger)
 
