@@ -29,7 +29,7 @@ python compressorMain.py
 5. Повторяем процедуру указанную во **2-ом *и* 4-ом** пунктах, пока значения погрешностей не будут удовлетворять требуемым.
 6. В итоге, программа выдаст рассчитанные параметры и вычислит их погрешности с первоначально оценёнными значениями (или выставленными).
 
-Сгенерированный отчёт _compressorReport.md_ будет расположен в папке _results/_ в корне репозитория (см. пример [_compressorReport.md_](https://github.com/StasF1/turboCharger/releases/download/v4.1/compressorReport.pdf) рассчитанный с настройками по умолчанию).
+Сгенерированный отчёт _compressorReport.md_ будет расположен в папке _results/_ в корне репозитория (см. пример [_compressorReport.md_](https://github.com/StasF1/turboCharger/releases/download/v1-beta/compressorReport.pdf) рассчитанный с настройками по умолчанию).
 
 ## Расчёт турбины
 Возможно выполнить расчёт и радиально-осевой, и осевой турбин и сравнить между собой результаты (они сохраняться в одну и ту же папку _results/_, но с разными именами).
@@ -52,7 +52,7 @@ python turbineMain.py
 6. Повторяем процедуру указанную в **3-ом *и* 5-ом** пунктах, пока значения погрешностей не будут удовлетворять требуемым.
 7. Программа выдаст рассчитанные параметры и вычислит их погрешности с полученными при расчёте компрессора значениями.
 
-Сгенерированный отчёт _radialTurbineReport.md_ будет расположен в папке _results/_ в корне репозитория (см. пример [_radialTurbineReport.md_](https://github.com/StasF1/turboCharger/releases/download/v4.1/radialTurbineReport.pdf) рассчитанный с настройками по умолчанию).
+Сгенерированный отчёт _radialTurbineReport.md_ будет расположен в папке _results/_ в корне репозитория (см. пример [_radialTurbineReport.md_](https://github.com/StasF1/turboCharger/releases/download/v1-beta/radialTurbineReport.pdf) рассчитанный с настройками по умолчанию).
 
 ### Расчёт осевой турбины
 1. Заходим в  *turbine/axial/* 
@@ -71,10 +71,10 @@ python turbineMain.py
 6. Повторяем процедуру указанную в **4-ом *и* 5-ом** пунктах, пока значения погрешностей не будут удовлетворять требуемым.
 7. Программа выдаст рассчитанные параметры и вычислит их погрешности с полученными при расчёте компрессора значениями.
 
-Сгенерированный отчёт _axialTurbineReport.md_ будет расположен в папке _results/_ в корне репозитория (см. пример [_axialTurbineReport.md_](https://github.com/StasF1/turboCharger/releases/download/v4.1/axialTurbineReport.pdf)).
+Сгенерированный отчёт _axialTurbineReport.md_ будет расположен в папке _results/_ в корне репозитория (см. пример [_axialTurbineReport.md_](https://github.com/StasF1/turboCharger/releases/download/v1-beta/axialTurbineReport.pdf)).
 
 ---
-[**Проект программы**](https://github.com/StasF1/turboCharger/releases/download/v4.1/turboCharger-v4.1_6DNK70-280.zip) с выставлеными настройками для расчёта крупного турбокомпрессора с осевой турбиной (для МОД 6ДНК70/280 или MAN 6S70ME-C8.2-GI-TII)
+[**Проект программы**](https://github.com/StasF1/turboCharger/releases/download/v1-beta/turboCharger-v1-beta_6DNK70-280.zip) с выставлеными настройками для расчёта крупного турбокомпрессора с осевой турбиной (для МОД 6ДНК70/280 или MAN 6S70ME-C8.2-GI-TII)
 
 Ne = 19620 кВт - номинальная мощность
 
